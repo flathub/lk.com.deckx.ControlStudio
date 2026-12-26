@@ -18,6 +18,6 @@ modules:
       - sh install-flatpak.sh
     sources:
       - type: archive
-        url: https://github.com/DeckX-Development/DeckX-Release/releases/download/v2.2.31/deckx-control-studio-2.2.31-linux-x64.tar.gz
-        sha256: dcaee8d6a8e01dd183d9a32fbcfd03b9bdae2964a5a4cad861190b44e49ed4aa
+        url: https://github.com/DeckX-Development/DeckX-Release/releases/download/v2.3.4/deckx-control-studio-2.3.4-linux-x64.tar.gz
+        sha256: f46da2cf3b22e65ad9246c1333833bbfebe27ed27d40bad1e169c07202c59023
         strip-components: 0
